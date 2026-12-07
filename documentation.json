@@ -21,7 +21,11 @@
           {
             "title": "Overview",
             "path": "india-overview",
-            "icon": "compass"
+            "icon": "compass",
+            "show-sidebar": false,
+            "show-toc": false,
+            "show-parent-label": false,
+            "content-width": "wide"
           },
           {
             "title": "Culture & people",
@@ -81,6 +85,9 @@
   "customCss": [
     {
       "src": "styles/migration.css"
+    },
+    {
+      "src": "styles/india-editorial.css"
     }
   ],
   "initialRoute": "india-overview",
